@@ -1,0 +1,30 @@
+{
+  "main": {
+    "fresh": {
+      "lo": 0.89200103,
+      "hi": 0.92733196,
+      "ordered_draws": 4294967296,
+      "largest_abs_difference_from_sampled_endpoints": 0.00027252566163282754
+    },
+    "flush": {
+      "lo": 0.892043763,
+      "hi": 0.933332006,
+      "ordered_draws": 4294967296,
+      "largest_abs_difference_from_sampled_endpoints": 0.0005438678883965542
+    },
+    "simple": {
+      "lo": 0.975290698,
+      "hi": 1.007677626,
+      "ordered_draws": 4294967296,
+      "largest_abs_difference_from_sampled_endpoints": 0.00027814991286312374
+    }
+  },
+  "direct": {
+    "fresh": {
+      "lo": 0.995999615,
+      "hi": 1.02098837,
+      "ordered_draws": 4294967296,
+      "largest_abs_difference_from_sampled_endpoints": 0.0001422952882861317
+    }
+  }
+}

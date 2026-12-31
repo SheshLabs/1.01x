@@ -1,0 +1,162 @@
+{
+  "cf2cbe2": {
+    "repo": "packaging",
+    "upstream": "https://github.com/pypa/packaging",
+    "tag": "25.0",
+    "commit": "cf2cbe2aec28f87c6228a6fb136c27931c9af407",
+    "parent": "a716c52b5f3ca9b4a512f538b80ced8ee01b2775",
+    "title": "Fix prerelease detection for `>` and `<` (#794)",
+    "src": "src/packaging/specifiers.py",
+    "test": "tests/test_specifiers.py"
+  },
+  "524b701": {
+    "repo": "packaging",
+    "upstream": "https://github.com/pypa/packaging",
+    "tag": "25.0",
+    "commit": "524b701c6e30fc4da9355117367273f591c6de72",
+    "parent": "b509bef6a4573595b23a97ecbfe569000918157f",
+    "title": "parse_{sdist,wheel}_filename: don't raise InvalidVersion (#721)",
+    "src": "src/packaging/utils.py",
+    "test": "tests/test_utils.py"
+  },
+  "55584fb": {
+    "repo": "packaging",
+    "upstream": "https://github.com/pypa/packaging",
+    "tag": "25.0",
+    "commit": "55584fb5ca327ba38b74ca5c668125caaebd9a5d",
+    "parent": "30d4a1c5fb5a6c32d6d725f97935330960ce5d15",
+    "title": "Ensure that the entire string is consumed with `parse_marker` (#687)",
+    "src": "src/packaging/_parser.py",
+    "test": "tests/test_markers.py"
+  },
+  "5c70ed4": {
+    "repo": "packaging",
+    "upstream": "https://github.com/pypa/packaging",
+    "tag": "25.0",
+    "commit": "5c70ed4f983c4b27e67c34fe67266e1514484bf0",
+    "parent": "30554f503a5368aabf6ee571bd9cdf29d5f00c12",
+    "title": "Allow `\"extra\"` to be `None` in the marker environment",
+    "src": "src/packaging/markers.py",
+    "test": "tests/test_markers.py"
+  },
+  "a79fb3a": {
+    "repo": "humanize",
+    "upstream": "https://github.com/python-humanize/humanize",
+    "tag": "4.12.3",
+    "commit": "a79fb3a6c8bbe52afe71cd278bbea3bda5241a41",
+    "parent": "8059ebe1732c89177709476165f6e87cc76fe1b7",
+    "title": "1.0 Byte should be displayed as 1 Byte",
+    "src": "src/humanize/filesize.py",
+    "test": "tests/test_filesize.py"
+  },
+  "11e62ee": {
+    "repo": "humanize",
+    "upstream": "https://github.com/python-humanize/humanize",
+    "tag": "4.12.3",
+    "commit": "11e62eeedb8990298c3612af82376dc2344d24f8",
+    "parent": "a0602c70bb6e11322107b51114333bab7adab021",
+    "title": "Fix regression in naturalsize for float",
+    "src": "src/humanize/filesize.py",
+    "test": "tests/test_filesize.py"
+  },
+  "e5a3976": {
+    "repo": "humanize",
+    "upstream": "https://github.com/python-humanize/humanize",
+    "tag": "4.12.3",
+    "commit": "e5a3976c5a053ae681ec388308d95065e4e35498",
+    "parent": "5cb0323fa93ea9b70da385f521da8df70861963a",
+    "title": "metric: fix precision format",
+    "src": "src/humanize/number.py",
+    "test": "tests/test_number.py"
+  },
+  "8705e29": {
+    "repo": "humanize",
+    "upstream": "https://github.com/python-humanize/humanize",
+    "tag": "4.12.3",
+    "commit": "8705e2967ee610a36143e2379bf091d75a1ed9b7",
+    "parent": "4569090681adf0bacdb2dbfbec2a79bd76c5cde5",
+    "title": "Fix intword for 1000 decillion",
+    "src": "src/humanize/number.py",
+    "test": "tests/test_number.py"
+  },
+  "ac6a2ac": {
+    "repo": "click",
+    "upstream": "https://github.com/pallets/click",
+    "tag": "8.2.1",
+    "commit": "ac6a2acfdb4550c35ce69ce54db502ba96c96324",
+    "parent": "884af5c20fdc95c9c7352df35c37273391464fb9",
+    "title": "Fix shell completion for nested groups",
+    "src": "src/click/shell_completion.py",
+    "test": "tests/test_shell_completion.py"
+  },
+  "4fd2fea": {
+    "repo": "click",
+    "upstream": "https://github.com/pallets/click",
+    "tag": "8.2.1",
+    "commit": "4fd2fea0db423d242aedcae0a5f664efe0a93484",
+    "parent": "9ce34f20d2370f2e298268227edf0ffce6b9725f",
+    "title": "Fix condition for setting flag value when type is provided",
+    "src": "src/click/core.py",
+    "test": "tests/test_options.py"
+  },
+  "bf1e8be": {
+    "repo": "click",
+    "upstream": "https://github.com/pallets/click",
+    "tag": "8.2.1",
+    "commit": "bf1e8be90c46428f8bf8b45f295af80cfaf2e188",
+    "parent": "5b1624bf09947d6f10eaffd63d6fb737dfe7656a",
+    "title": "show correct value for flag default when using default_map",
+    "src": "src/click/core.py",
+    "test": "tests/test_defaults.py"
+  },
+  "61f8101": {
+    "repo": "click",
+    "upstream": "https://github.com/pallets/click",
+    "tag": "8.2.1",
+    "commit": "61f8101f4e0d02cb902ef17853fa35ad88185265",
+    "parent": "c021f05c838c1d0401ebc340d1de9b663c7fb578",
+    "title": "Fix printing of default option value to handle empty strings",
+    "src": "src/click/core.py",
+    "test": "tests/test_options.py"
+  },
+  "16b3830": {
+    "repo": "rich",
+    "upstream": "https://github.com/Textualize/rich",
+    "tag": "v14.0.0",
+    "commit": "16b3830408df98db41967774e59175a1f919ce25",
+    "parent": "5ba9cb56e68dcdf2db50c214d8f1412c8a50761b",
+    "title": "fix(table): highlight columns added by add_row",
+    "src": "rich/table.py",
+    "test": "tests/test_table.py"
+  },
+  "6055e2d": {
+    "repo": "rich",
+    "upstream": "https://github.com/Textualize/rich",
+    "tag": "v14.0.0",
+    "commit": "6055e2d8ef98e5487949b9c6e5d0dfce6a5b9e28",
+    "parent": "b6f2f7aa5b27f612f391cd28212aff51ad0d42d1",
+    "title": "fix for missing field in dataclass",
+    "src": "rich/pretty.py",
+    "test": "tests/test_pretty.py"
+  },
+  "5cb1035": {
+    "repo": "rich",
+    "upstream": "https://github.com/Textualize/rich",
+    "tag": "v14.0.0",
+    "commit": "5cb1035cb734873f7cb85307177665e931c3fc13",
+    "parent": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf",
+    "title": "added test",
+    "src": "rich/text.py",
+    "test": "tests/test_text.py"
+  },
+  "06a7555": {
+    "repo": "rich",
+    "upstream": "https://github.com/Textualize/rich",
+    "tag": "v14.0.0",
+    "commit": "06a7555c367f10285bb86764ee3cb7e51856a694",
+    "parent": "c478588f3c228a4e86741a057c42b452d7bc6bce",
+    "title": "fix superfluous space",
+    "src": "rich/markdown.py",
+    "test": "tests/test_markdown.py"
+  }
+}
