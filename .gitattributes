@@ -1,0 +1,8 @@
+# Keep the frozen study files byte-identical on Windows, macOS and Linux.
+* text=auto eol=lf
+*.zip binary
+*.webp binary
+*.pdf binary
+repairs/** -text
+pilot/** -text
+benchmarks/*.csv -text

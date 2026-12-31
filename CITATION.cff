@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the study whose results you use."
+title: "1.01x — Tool reuse and evidence selection for AI agents"
+type: software
+authors:
+  - name: Shesh Labs
+    website: "https://www.sheshlabs.com/"
+repository-code: "https://github.com/SheshLabs/1.01x"
+url: "https://www.sheshlabs.com/1-01x"
+keywords:
+  - coding agents
+  - tool reuse
+  - evidence selection
+  - reproducibility

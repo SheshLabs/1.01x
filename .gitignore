@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.work/
+.mypy_cache/
+.pytest_cache/
+*.gguf
+.env
+/replication/
+/replay-output/
