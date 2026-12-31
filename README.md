@@ -67,6 +67,6 @@ Selecting from completed outputs changes what the model reads. Skipping a call r
 
 The [repair archive](agent-reuse-v2.zip) and [pilot archive](agent-reuse-results-v1.zip) preserve the original records, source, settings and checksums. Offline replay checks the saved observations. Measuring new timings and model choices requires the pinned environments and separate model downloads.
 
-[Ananya Raj Mohan Singh Bhadauriya](https://github.com/armsbh) led the research at Shesh Labs. Codex assisted with implementation, experiments and reporting. The studies are local measurements from the lab. Independent replication reports are welcome through [GitHub Issues](https://github.com/SheshLabs/1.01x/issues).
+[Ananya Raj Mohan Singh Bhadauriya](https://github.com/armsbh) led the research at Shesh Labs. Codex assisted with implementation and reporting. The studies are local measurements from the lab. Independent replication reports are welcome through [GitHub Issues](https://github.com/SheshLabs/1.01x/issues).
 
 [Citation](CITATION.cff) · [Third-party notices](NOTICES.txt) · [Research roadmap](https://www.sheshlabs.com/research#roadmap) · [hello@sheshlabs.com](mailto:hello@sheshlabs.com)
